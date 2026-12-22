@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    environment:
+      HIREIQ_DB: /app/runtime/hireiq.sqlite3
+      HIREIQ_LLM_URL: ${HIREIQ_LLM_URL:-}
+      HIREIQ_LLM_KEY: ${HIREIQ_LLM_KEY:-}
+      HIREIQ_LLM_MODEL: ${HIREIQ_LLM_MODEL:-}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - hireiq-db:/app/runtime
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/health',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+  ui:
+    build: .
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      HIREIQ_API_URL: http://api:8000
+    command: ["python","-m","streamlit","run","app.py","--server.address","0.0.0.0","--server.port","8501","--server.headless","true"]
+    ports:
+      - "127.0.0.1:8501:8501"
+volumes:
+  hireiq-db:

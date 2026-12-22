@@ -1,0 +1,502 @@
+skill,category,importance
+python,programming,1.0
+java,programming,1.0
+c++,programming,1.0
+c#,programming,1.0
+c,programming,0.9
+javascript,programming,1.0
+typescript,programming,1.0
+go,programming,0.9
+rust,programming,0.9
+r,programming,0.9
+scala,programming,0.9
+php,programming,0.8
+ruby,programming,0.8
+kotlin,programming,0.9
+swift,programming,0.9
+dart,programming,0.8
+perl,programming,0.7
+lua,programming,0.7
+haskell,programming,0.7
+elixir,programming,0.7
+clojure,programming,0.7
+groovy,programming,0.7
+matlab,programming,0.8
+julia,programming,0.8
+bash,programming,0.8
+shell scripting,programming,0.8
+powershell,programming,0.8
+solidity,programming,0.8
+objective-c,programming,0.8
+vba,programming,0.7
+sas,programming,0.8
+cobol,programming,0.7
+fortran,programming,0.7
+html,web,0.8
+html5,web,0.8
+css,web,0.8
+css3,web,0.8
+sass,web,0.7
+scss,web,0.7
+tailwind css,web,0.8
+bootstrap,web,0.7
+webpack,web,0.7
+vite,web,0.7
+babel,web,0.6
+graphql,web,0.9
+rest api,web,0.9
+grpc,web,0.9
+websockets,web,0.8
+oauth,web,0.8
+jwt,web,0.8
+webassembly,web,0.8
+pwa,web,0.7
+seo,web,0.6
+react,framework,1.0
+react native,framework,0.9
+angular,framework,0.9
+vue,framework,0.9
+svelte,framework,0.8
+next.js,framework,0.9
+nuxt.js,framework,0.8
+django,framework,0.9
+flask,framework,0.9
+fastapi,framework,0.9
+spring boot,framework,1.0
+spring,framework,0.9
+hibernate,framework,0.8
+express.js,framework,0.9
+nest.js,framework,0.8
+node.js,framework,1.0
+asp.net,framework,0.9
+.net,framework,0.9
+.net core,framework,0.9
+laravel,framework,0.8
+symfony,framework,0.7
+ruby on rails,framework,0.8
+flutter,mobile,0.9
+android sdk,mobile,0.9
+jetpack compose,mobile,0.8
+swiftui,mobile,0.8
+uikit,mobile,0.8
+ionic,mobile,0.7
+xamarin,mobile,0.7
+redux,framework,0.8
+zustand,framework,0.7
+jquery,framework,0.6
+celery,framework,0.8
+sqlalchemy,framework,0.8
+pydantic,framework,0.8
+sql,database,1.0
+mysql,database,0.9
+postgresql,database,1.0
+mongodb,database,0.9
+redis,database,0.9
+cassandra,database,0.8
+oracle,database,0.8
+pl/sql,database,0.8
+t-sql,database,0.8
+microsoft sql server,database,0.9
+sqlite,database,0.7
+dynamodb,database,0.9
+elasticsearch,database,0.9
+opensearch,database,0.8
+neo4j,database,0.8
+couchdb,database,0.7
+mariadb,database,0.8
+clickhouse,database,0.8
+cockroachdb,database,0.8
+snowflake,database,0.9
+bigquery,database,0.9
+redshift,database,0.9
+firestore,database,0.8
+memcached,database,0.7
+influxdb,database,0.7
+timescaledb,database,0.7
+pinecone,database,0.8
+milvus,database,0.8
+weaviate,database,0.8
+faiss,database,0.8
+machine learning,ai_ml,1.0
+deep learning,ai_ml,1.0
+natural language processing,ai_ml,1.0
+computer vision,ai_ml,1.0
+reinforcement learning,ai_ml,0.9
+pytorch,ai_ml,1.0
+tensorflow,ai_ml,1.0
+scikit-learn,ai_ml,1.0
+keras,ai_ml,0.8
+jax,ai_ml,0.9
+xgboost,ai_ml,0.9
+lightgbm,ai_ml,0.9
+catboost,ai_ml,0.8
+transformers,ai_ml,0.9
+huggingface,ai_ml,0.9
+large language models,ai_ml,1.0
+generative ai,ai_ml,1.0
+rag,ai_ml,0.9
+langchain,ai_ml,0.9
+llamaindex,ai_ml,0.8
+prompt engineering,ai_ml,0.8
+fine-tuning,ai_ml,0.9
+lora,ai_ml,0.8
+opencv,ai_ml,0.9
+spacy,ai_ml,0.8
+nltk,ai_ml,0.8
+gensim,ai_ml,0.7
+onnx,ai_ml,0.8
+tensorrt,ai_ml,0.8
+mlflow,ai_ml,0.9
+kubeflow,ai_ml,0.8
+weights and biases,ai_ml,0.8
+mlops,ai_ml,0.9
+pandas,ai_ml,0.9
+numpy,ai_ml,0.9
+scipy,ai_ml,0.8
+matplotlib,ai_ml,0.7
+seaborn,ai_ml,0.7
+plotly,ai_ml,0.7
+statsmodels,ai_ml,0.8
+data science,ai_ml,1.0
+data analysis,ai_ml,0.9
+statistical modeling,ai_ml,0.9
+feature engineering,ai_ml,0.9
+hyperparameter tuning,ai_ml,0.8
+a/b testing,ai_ml,0.8
+time series forecasting,ai_ml,0.9
+recommendation systems,ai_ml,0.9
+anomaly detection,ai_ml,0.8
+neural networks,ai_ml,0.9
+word2vec,ai_ml,0.8
+bert,ai_ml,0.9
+gpt,ai_ml,0.9
+spark,data_engineering,0.9
+spark,data_engineering,0.9
+pyspark,data_engineering,0.9
+hadoop,data_engineering,0.8
+hive,data_engineering,0.8
+kafka,data_engineering,1.0
+flink,data_engineering,0.9
+airflow,data_engineering,0.9
+dagster,data_engineering,0.8
+prefect,data_engineering,0.8
+dbt,data_engineering,0.9
+etl,data_engineering,0.9
+elt,data_engineering,0.8
+data warehousing,data_engineering,0.9
+data pipeline,data_engineering,0.9
+databricks,data_engineering,0.9
+snowflake snowpark,data_engineering,0.8
+talend,data_engineering,0.7
+informatica,data_engineering,0.7
+aws glue,data_engineering,0.8
+kinesis,data_engineering,0.8
+aws,cloud,1.0
+ec2,cloud,0.8
+s3,cloud,0.8
+aws lambda,cloud,0.9
+rds,cloud,0.8
+eks,cloud,0.9
+ecs,cloud,0.8
+cloudformation,cloud,0.8
+sagemaker,cloud,0.9
+sqs,cloud,0.8
+sns,cloud,0.7
+cloudfront,cloud,0.7
+route 53,cloud,0.7
+azure,cloud,1.0
+azure devops,cloud,0.8
+aks,cloud,0.8
+azure functions,cloud,0.8
+gcp,cloud,1.0
+gke,cloud,0.8
+cloud run,cloud,0.8
+vertex ai,cloud,0.8
+docker,cloud,1.0
+kubernetes,cloud,1.0
+helm,cloud,0.8
+istio,cloud,0.8
+terraform,cloud,1.0
+pulumi,cloud,0.8
+ansible,cloud,0.9
+puppet,cloud,0.7
+packer,cloud,0.7
+vagrant,cloud,0.7
+ci/cd,cloud,1.0
+jenkins,cloud,0.9
+github actions,cloud,0.9
+gitlab ci,cloud,0.9
+circleci,cloud,0.8
+argocd,cloud,0.9
+linux,cloud,1.0
+ubuntu,cloud,0.7
+red hat,cloud,0.8
+nginx,cloud,0.8
+apache http server,cloud,0.7
+haproxy,cloud,0.8
+prometheus,cloud,0.9
+grafana,cloud,0.9
+datadog,cloud,0.9
+splunk,cloud,0.8
+elk stack,cloud,0.8
+opentelemetry,cloud,0.8
+serverless,cloud,0.8
+microservices,cloud,0.9
+load balancing,cloud,0.8
+git,tools,0.9
+github,tools,0.8
+gitlab,tools,0.8
+bitbucket,tools,0.7
+jira,tools,0.7
+confluence,tools,0.6
+postman,tools,0.8
+swagger,tools,0.8
+openapi,tools,0.8
+figma,tools,0.7
+tableau,tools,0.9
+power bi,tools,0.9
+looker,tools,0.8
+excel,tools,0.7
+vim,tools,0.6
+vs code,tools,0.6
+intellij idea,tools,0.6
+maven,tools,0.7
+gradle,tools,0.7
+npm,tools,0.7
+yarn,tools,0.7
+pip,tools,0.7
+poetry,tools,0.7
+conda,tools,0.7
+rabbitmq,tools,0.8
+zeromq,tools,0.7
+pytest,testing,0.9
+unittest,testing,0.8
+junit,testing,0.8
+selenium,testing,0.8
+playwright,testing,0.8
+jest,testing,0.8
+mocha,testing,0.7
+postman newman,testing,0.7
+jmeter,testing,0.8
+locust,testing,0.8
+tdd,testing,0.8
+bdd,testing,0.7
+sonarqube,testing,0.8
+unit testing,testing,0.8
+integration testing,testing,0.8
+end-to-end testing,testing,0.8
+cybersecurity,security,0.9
+penetration testing,security,0.9
+owasp,security,0.9
+iam,security,0.8
+siem,security,0.8
+soc,security,0.8
+tls,security,0.8
+ssl,security,0.8
+kerberos,security,0.7
+active directory,security,0.8
+nmap,security,0.7
+wireshark,security,0.8
+burp suite,security,0.8
+metasploit,security,0.7
+vulnerability assessment,security,0.8
+zero trust,security,0.8
+tcp/ip,networking,0.8
+dns,networking,0.8
+http,networking,0.8
+vpn,networking,0.7
+bgp,networking,0.7
+vlan,networking,0.7
+firewall,networking,0.8
+sdn,networking,0.7
+agile,methodology,0.7
+scrum,methodology,0.7
+kanban,methodology,0.6
+devops,methodology,0.9
+devsecops,methodology,0.9
+site reliability engineering,methodology,0.9
+system design,methodology,0.9
+distributed systems,methodology,0.9
+data structures,methodology,0.9
+algorithms,methodology,0.9
+object-oriented programming,methodology,0.8
+functional programming,methodology,0.8
+design patterns,methodology,0.8
+software architecture,methodology,0.9
+cloud architecture,methodology,0.9
+code review,methodology,0.7
+clean code,methodology,0.7
+domain-driven design,methodology,0.8
+event-driven architecture,methodology,0.8
+cqrs,methodology,0.7
+api design,methodology,0.8
+performance optimization,methodology,0.8
+troubleshooting,methodology,0.7
+project management,methodology,0.7
+technical writing,methodology,0.6
+linux kernel,cloud,0.8
+ebpf,cloud,0.8
+cuda,ai_ml,0.9
+triton,ai_ml,0.8
+vllm,ai_ml,0.8
+fastapi pydantic,framework,0.8
+prisma,database,0.8
+typeorm,database,0.7
+drizzle,database,0.7
+supabase,cloud,0.8
+firebase,cloud,0.8
+vercel,cloud,0.8
+netlify,cloud,0.7
+cloudflare,cloud,0.8
+hadoop mapreduce,data_engineering,0.8
+iceberg,data_engineering,0.8
+delta lake,data_engineering,0.8
+parquet,data_engineering,0.8
+avro,data_engineering,0.7
+protobuf,web,0.8
+thrift,web,0.7
+mockito,testing,0.8
+vitest,testing,0.8
+storybook,web,0.7
+three.js,web,0.7
+webgl,web,0.7
+d3.js,web,0.8
+chart.js,web,0.7
+streamlit,framework,0.8
+gradio,framework,0.8
+celery beat,framework,0.7
+gunicorn,cloud,0.7
+uvicorn,cloud,0.7
+caddy,cloud,0.7
+traefik,cloud,0.8
+envoy,cloud,0.8
+systemd,cloud,0.7
+cron,cloud,0.7
+awk,programming,0.7
+sed,programming,0.7
+regex,programming,0.8
+cmake,tools,0.7
+bazel,tools,0.7
+nix,tools,0.7
+kustomize,cloud,0.8
+fluxcd,cloud,0.8
+packer hashicorp,cloud,0.7
+openpolicyagent,security,0.8
+snyk,security,0.8
+trivy,security,0.8
+dependabot,security,0.7
+iso 27001,security,0.8
+soc 2,security,0.8
+gdpr,security,0.7
+hipaa,security,0.7
+pci dss,security,0.7
+saml,security,0.8
+openid connect,security,0.8
+rbac,security,0.8
+kms,security,0.8
+waf,security,0.8
+ddos mitigation,security,0.7
+packet capture,networking,0.7
+load testing,testing,0.8
+chaos engineering,methodology,0.8
+observability,cloud,0.9
+incident response,security,0.8
+capacity planning,methodology,0.7
+data modeling,database,0.9
+query optimization,database,0.9
+database sharding,database,0.8
+acid transactions,database,0.8
+cap theorem,methodology,0.8
+apache iceberg,data_engineering,0.8
+polars,ai_ml,0.8
+duckdb,database,0.8
+scikit-image,ai_ml,0.8
+detectron2,ai_ml,0.8
+yolo,ai_ml,0.8
+whisper,ai_ml,0.8
+stable diffusion,ai_ml,0.8
+embeddings,ai_ml,0.9
+vector database,database,0.9
+semantic search,ai_ml,0.9
+information retrieval,ai_ml,0.9
+tf-idf,ai_ml,0.8
+named entity recognition,ai_ml,0.9
+topic modeling,ai_ml,0.8
+sentiment analysis,ai_ml,0.8
+text classification,ai_ml,0.8
+optical character recognition,ai_ml,0.8
+speech recognition,ai_ml,0.8
+graph neural networks,ai_ml,0.8
+bayesian statistics,ai_ml,0.8
+causal inference,ai_ml,0.8
+monte carlo simulation,ai_ml,0.8
+linear programming,ai_ml,0.8
+operations research,ai_ml,0.8
+spark streaming,data_engineering,0.8
+structured streaming,data_engineering,0.8
+change data capture,data_engineering,0.8
+debezium,data_engineering,0.8
+apache superset,tools,0.8
+metabase,tools,0.7
+qlik,tools,0.7
+alteryx,tools,0.7
+ssis,data_engineering,0.7
+ssrs,tools,0.7
+ssas,data_engineering,0.7
+tfs,tools,0.7
+subversion,tools,0.6
+mercurial,tools,0.6
+perforce,tools,0.6
+appium,testing,0.8
+testng,testing,0.8
+cucumber,testing,0.8
+gatling,testing,0.8
+k6,testing,0.8
+swagger ui,tools,0.7
+insomnia,tools,0.7
+charles proxy,tools,0.7
+android studio,mobile,0.8
+xcode,mobile,0.8
+cocoapods,mobile,0.7
+gradle android,mobile,0.7
+expo,mobile,0.8
+capacitor,mobile,0.7
+electron,framework,0.8
+tauri,framework,0.8
+qt,framework,0.8
+boost,programming,0.8
+stl,programming,0.8
+eigen,ai_ml,0.7
+mpi,programming,0.8
+openmp,programming,0.8
+cuda c++,ai_ml,0.8
+ros,methodology,0.8
+embedded c,programming,0.8
+rtos,programming,0.8
+vhdl,programming,0.7
+verilog,programming,0.7
+fpga,programming,0.8
+mqtt,networking,0.8
+coap,networking,0.7
+ble,networking,0.7
+zigbee,networking,0.7
+apache tomcat,cloud,0.7
+jboss,cloud,0.7
+websphere,cloud,0.7
+iis,cloud,0.7
+glassfish,cloud,0.6
+celery redis,framework,0.7
+rabbitmq amqp,tools,0.7
+nats,cloud,0.8
+etcd,cloud,0.8
+zookeeper,data_engineering,0.8
+consul service mesh,cloud,0.7
+linkerd,cloud,0.8
+crossplane,cloud,0.8
+terragrunt,cloud,0.8
+opentofu,cloud,0.8
+bicep,cloud,0.8
+arm templates,cloud,0.7
+cloudwatch,cloud,0.8
+cloudtrail,security,0.8
+rstudio,tools,0.7

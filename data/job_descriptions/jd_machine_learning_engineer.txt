@@ -1,0 +1,20 @@
+Job Title: Senior Machine Learning Engineer
+Company: CloudScale AI
+Location: San Francisco, CA
+Experience: 4+ years of experience in machine learning and data science.
+Education: Master of Science or Bachelor of Science in Computer Science, AI, or related field.
+
+About the Role:
+We are seeking an experienced Senior Machine Learning Engineer to design, build, and deploy production ML models.
+You will architect distributed training pipelines and evaluate complex NLP algorithms.
+
+Key Responsibilities:
+- Design end-to-end NLP and computer vision systems using Python, PyTorch, and TensorFlow.
+- Optimize transformer architectures and deep learning models for latency and throughput.
+- Deploy scalable microservices with Docker, Kubernetes, and AWS cloud infrastructure.
+- Build reliable data extraction pipelines using SQL and PostgreSQL.
+- Collaborate with software engineers using Git, CI/CD, and Jira.
+
+Required Skills:
+- Python, PyTorch, TensorFlow, Machine Learning, Deep Learning, NLP, Natural Language Processing, Docker, Kubernetes, AWS, SQL.
+- Strong grounding in linear algebra, statistics, and evaluation metrics (Precision, Recall, F1).

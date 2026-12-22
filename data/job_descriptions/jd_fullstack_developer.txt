@@ -1,0 +1,15 @@
+Job Title: Full Stack Developer
+Company: Apex FinTech
+Location: New York, NY
+Experience: 3+ years experience in full stack software development.
+Education: B.Tech or Bachelor of Science in Computer Science or Software Engineering.
+
+About the Role:
+Apex FinTech is hiring a passionate Full Stack Developer to build high-performance financial dashboards and responsive web applications.
+
+Required Skills:
+- Frontend: React, TypeScript, JavaScript, HTML, CSS.
+- Backend: Python, FastAPI, Node.js, Express.
+- Databases: PostgreSQL, MongoDB, Redis, SQL.
+- Cloud & Tools: Docker, Git, CI/CD, Postman.
+- Experience with RESTful APIs, state management, and real-time websockets.

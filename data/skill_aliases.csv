@@ -1,0 +1,107 @@
+alias,canonical_skill
+reactjs,react
+react.js,react
+react js,react
+node js,node.js
+nodejs,node.js
+node,node.js
+nextjs,next.js
+nuxtjs,nuxt.js
+vuejs,vue
+vue.js,vue
+angularjs,angular
+expressjs,express.js
+express,express.js
+nestjs,nest.js
+k8s,kubernetes
+kube,kubernetes
+postgres,postgresql
+pg,postgresql
+mongo,mongodb
+sklearn,scikit-learn
+scikitlearn,scikit-learn
+ml,machine learning
+dl,deep learning
+rl,reinforcement learning
+llm,large language models
+llms,large language models
+genai,generative ai
+gen ai,generative ai
+tf,tensorflow
+pytorch lightning,pytorch
+amazon web services,aws
+aws ec2,ec2
+amazon ec2,ec2
+aws s3,s3
+amazon s3,s3
+aws rds,rds
+amazon rds,rds
+aws eks,eks
+amazon eks,eks
+aws ecs,ecs
+amazon ecs,ecs
+aws sqs,sqs
+amazon sqs,sqs
+aws sns,sns
+amazon sns,sns
+aws cloudformation,cloudformation
+aws sagemaker,sagemaker
+amazon sagemaker,sagemaker
+aws dynamodb,dynamodb
+amazon dynamodb,dynamodb
+aws redshift,redshift
+amazon redshift,redshift
+aws cloudwatch,cloudwatch
+aws iam,iam
+microsoft azure,azure
+google cloud,gcp
+google cloud platform,gcp
+google bigquery,bigquery
+ci cd,ci/cd
+cicd,ci/cd
+golang,go
+c sharp,c#
+csharp,c#
+cpp,c++
+dotnet,.net
+dot net,.net
+dotnet core,.net core
+ts,typescript
+js,javascript
+py,python
+powerbi,power bi
+ms sql,microsoft sql server
+mssql,microsoft sql server
+sql server,microsoft sql server
+ms excel,excel
+microsoft excel,excel
+hf,huggingface
+hugging face,huggingface
+w&b,weights and biases
+wandb,weights and biases
+rest,rest api
+restful,rest api
+restful api,rest api
+restful apis,rest api
+oop,object-oriented programming
+dsa,data structures
+sre,site reliability engineering
+drf,django rest framework
+tailwindcss,tailwind css
+tailwind,tailwind css
+gh actions,github actions
+gitlab ci/cd,gitlab ci
+docker-compose,docker compose
+k8s helm,helm
+elk,elk stack
+prometheus/grafana,prometheus
+open telemetry,opentelemetry
+otel,opentelemetry
+gcp gke,gke
+azure aks,aks
+apache spark,spark
+spark sql,spark
+pyspark sql,pyspark
+kafka streams,kafka
+airflow dag,airflow
+nlp,natural language processing

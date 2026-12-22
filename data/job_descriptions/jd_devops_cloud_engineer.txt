@@ -1,0 +1,16 @@
+Job Title: Senior DevOps & Cloud Infrastructure Engineer
+Company: Nexus Networks
+Location: Austin, TX
+Experience: 5+ years of experience in cloud infrastructure and DevOps automation.
+Education: Bachelor of Science in Information Technology or Computer Engineering.
+
+Responsibilities:
+- Manage multi-region cloud infrastructure on AWS and GCP.
+- Automate configuration and deployment using Terraform, Ansible, and Docker.
+- Orchestrate high-availability microservices using Kubernetes.
+- Implement robust CI/CD pipelines using Jenkins and GitHub Actions.
+- Maintain Linux server clusters and monitor system reliability.
+
+Required Skills:
+- AWS, GCP, Docker, Kubernetes, Terraform, Linux, CI/CD, Jenkins, Python, Git.
+- Scripting in Python and Bash for automated deployment and cloud networking.

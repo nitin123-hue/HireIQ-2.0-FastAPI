@@ -1,0 +1,4 @@
+# HireIQ Training & Test Dependencies (adds PyTorch for Skip-Gram Word2Vec training)
+-r requirements.txt
+torch>=2.0.0
+pytest>=8.0.0
